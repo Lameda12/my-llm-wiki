@@ -1,10 +1,26 @@
 # WikiClaude — LLM-Maintained Personal Knowledge Base
 
+## Built from Karpathy's LLM Wiki idea
+
+Andrej Karpathy dropped this as a pure "idea file" instead of code — because in the age of LLM agents, the idea is what matters.
+
+I turned it into a ready-to-run WikiClaude setup:
+- Paste once into Claude
+- Get a persistent, auto-updating Obsidian wiki
+- Full git + GitHub sync on every ingest
+
+No hosted app. No subscription. You own everything.
+
+→ [Karpathy's original post](https://x.com/karpathy/status/2040470801506541998)  
+→ [His gist (the exact idea file)](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
+
+If you're a builder, researcher, or anyone who reads a lot and wants their knowledge to compound — this is for you.
+
+---
+
 A persistent, compounding wiki maintained entirely by Claude. You source. Claude synthesizes, cross-references, and keeps everything current.
 
 > Obsidian is the IDE. Claude is the programmer. The wiki is the codebase.
-
-Inspired by [Andrej Karpathy's LLM Wiki idea](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 
 ---
 
