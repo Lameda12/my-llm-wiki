@@ -243,4 +243,5 @@ gh repo create my-llm-wiki --public --source . --remote origin --push
 
 ---
 
-*Schema version: 1.0 — 2026-04-05*
+*Schema version: 1.0 — 2026-04-05*  
+*Based on the [LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) by Andrej Karpathy.*
