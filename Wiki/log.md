@@ -5,6 +5,14 @@
 
 ---
 
+## [2026-04-05] MAINT | Wiki index refresh after full content audit
+
+- Audited all markdown pages under `Wiki/`, `Wiki/_concepts/`, `Wiki/_entities/`, and `Wiki/_sources/`
+- Refreshed `Wiki/index.md` to list every page with a short summary and link
+- Recovery work: none required; all file reads succeeded on the first attempt
+
+---
+
 ## [2026-04-05] INGEST | Full 40-project ACOA AI list — named recipients + amounts
 
 - Source: Government of Canada / ACOA project list (2026-03-03)
